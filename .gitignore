@@ -35,10 +35,11 @@ htmlcov/
 # *.csv
 
 # --- Notebooks (opcional) ---
- notebooks/.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+notebooks/
 
- #nunca comitar
- .env
+#nunca comitar
+.env
 .env.*
 !.env.example
 **/.env
