@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+
+# --- Ambientes virtuais ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Ferramentas ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Dados (decida se quer versionar) ---
+# Descomente as linhas abaixo se NÃO quiser os CSVs no GitHub
+# data_raw/
+# data_processed/
+# *.csv
+
+# --- Notebooks (opcional) ---
+ notebooks/.ipynb_checkpoints/
+
+ #nunca comitar
+ .env
+.env.*
+!.env.example
+**/.env
+.streamlit/secrets.toml
+**/secrets.toml
